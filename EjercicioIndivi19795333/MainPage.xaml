@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="EjercicioIndivi19795333.MainPage">
+
+    <VerticalStackLayout Spacing="15" Padding="20">
+
+        <Label Text="Ejercicio individual Rectángulo" FontSize="Title" FontAttributes="Bold"/>
+
+        <Entry x:Name="baseEntry" Placeholder="Base" Keyboard="Numeric"/>
+
+        <Entry x:Name="alturaEntry" Placeholder="Altura " Keyboard="Numeric"/>
+
+        <Button Text="Guardar" Clicked="OnSaveButton_Clicked" BackgroundColor="#007ACC" TextColor="White"/>
+
+        
+
+        <ListView x:Name="RectangulosListView"
+                  ItemSelected="OnRectanguloSelected"
+                  HasUnevenRows="True">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <ViewCell>
+                        <StackLayout Padding="10">
+                            <Label Text="{Binding Descripcion}" FontSize="Small"/>
+                        </StackLayout>
+                    </ViewCell>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+    </VerticalStackLayout>
+
+</ContentPage>
